@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather Dashboard</title>
+</head>
+<body>
+  <h1>Weather in <%= Configuration.city %></h1>
+  <p>Temperature: <%= weather_data[:main][:temp] %></p>
+  <p>Humidity: <%= weather_data[:main][:humidity] %></p>
+  <p>Weather: <%= weather_data[:weather][0][:description] %></p>
+</body>
+</html>
